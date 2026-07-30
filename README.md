@@ -5,7 +5,7 @@ A collection of Jupyter notebooks implementing classical machine learning models
 ## Structure
 
 ```
-סיווג/       (Classification)
+Classification/
   ├── decision_tree.ipynb
   ├── knn.ipynb
   ├── logistic_regression.ipynb
@@ -16,13 +16,13 @@ A collection of Jupyter notebooks implementing classical machine learning models
   ├── kmeans.ipynb
   └── Titanic-Dataset.csv / Titanic-Relevant.csv
 
-אשכול/       (Clustering)
+Clustering/
   ├── dbscan.ipynb
   ├── kmeans.ipynb
   ├── normalize_avocado.ipynb
   └── Avocado-Dataset.csv / Avocado-Relevant.csv
 
-רגרסיה/      (Regression)
+Regression/
   ├── linear_regression.ipynb
   ├── knn.ipynb
   ├── random_forest.ipynb
